@@ -1,0 +1,21 @@
+services:
+  my annapepe:
+    build: 
+      context: 
+      dockerfile: dockerfile
+    ports:
+      -8080:80
+  my mariadb:
+    image: mariadb:latest
+    enviroment:
+      - MARIADB_ROOT_PASSWORD=my-secret-password
+    volumes:
+      - 
+    my pma:
+      image: phpmyadmin:latest
+      ports:
+        - 8081:80
+      enviroments:
+        - PMA_HOST=my_mariadb
+  
+  

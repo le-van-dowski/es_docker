@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <title>GiappoGira</title>
+
+    <link rel="icon" type="image/x-icon" href="../images/favicon.jpg">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body class="montserrat  overflow-x-hidden">
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar bg_navbar3 fixed-top" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">GIAPPOGIRA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-top navbar_fit" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">GIAPPOGIRA</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="../index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./territorio.html">Territorio</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Cultura
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="./lingua.html">Lingua</a></li>
+                                <li><a class="dropdown-item" href="./arte.html">Arte</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./societa.html">Società</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./index.html">About Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- COVER -->
+
+    <div class="row g-0 copertura text-center d-flex flex-column-reverse flex-lg-row">
+        <div class="col-12 col-lg-6 bg_scatola3 text-light p-5">
+            <h1>SOCIETÁ </h1>
+            <div class="row w-75 mx-auto">
+                <div class="col-6 text-center dim_gatti">
+                    <a href="#convenzioni" class="text-decoration-none text-light">
+                        <img src="../images/gatto_urlo.png" alt="convenzioni">
+                        <p>convenzioni sociali</p>
+                    </a>
+                </div>
+                <div class="col-6 text-center dim_gatti">
+                    <a href="#costi_di_vita" class="text-decoration-none text-light">
+                        <img src="../images/gatto_insaccato.png" alt="costi di vita">
+                        <p>costi di vita</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-lg-6 bg_societa">
+        </div>
+    </div>
+
+    <!-- CONVENZIONI -->
+
+    <div id="convenzioni" class="row w-75 mx-auto my-5">
+
+        <div class="col-md-8 bgDiv p-0 d-flex align-items-end">
+            <div class="text-light p-5">
+                <h2 class="fw-bold fs-2">CONVENZIONI SOCIALI</h2>
+                <hr class="mt-4 w-25 opacity-100">
+                <a href="#modal-md" data-bs-toggle="modal" class="text-decoration-none text-light">
+                    <p class="d-none d-md-block">ESPANDI IL CONTENUTO</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-4 contInfo p-5">
+            <!-- elemento 1 -->
+            <div>
+                <p>CONVENZIONI SOCIALI</p>
+                <p>Rispetto per l'armonia sociale</p>
+                <p class="d-md-none fw-light">Concetto fondamentale nella società giapponese, per il quale si
+                    mira ad evitare conflitti aperti e a non disturbare gli altri, come ad esempio col volume della voce
+                    in
+                    luogo pubblico.</p>
+            </div>
+            <hr class="w-75 mx-auto my-3">
+            <!-- elemento 2 -->
+            <div>
+                <p>CONVENZIONI SOCIALI</p>
+                <p>Rispetto per l'autorità</p>
+                <p class="d-md-none fw-light">Nella cultura giapponese è radicata la gerarchia sociale,
+                    con un rispetto particolarmente forte per gli anziani, i superiori sul posto di lavoro e,
+                    in generale, le figure di autorità</p>
+            </div>
+            <hr class="w-75 mx-auto my-3">
+            <!-- elemento 3 -->
+            <div>
+                <p>CONVENZIONI SOCIALI</p>
+                <p>Educazione e lavoro</p>
+                <p class="d-md-none fw-light">L'istruzione è altamente valorizzata ed è presente
+                    una grande pressione per ottenere buoni risultati accademici. Il mondo del lavoro è altrettanto
+                    competitivo, in quanto vengono fortemente valorizzate la produttività e collaboratività volte alla
+                    società</p>
+            </div>
+            <hr class="w-75 mx-auto my-3">
+            <!-- elemento 4 -->
+            <div>
+                <p>CONVENZIONI SOCIALI</p>
+                <p>Ordine e pulizia</p>
+                <p class="d-md-none fw-light">Nella maggior parte dei luoghi pubblici è rivolta grande attenzione per la
+                    pulizia,
+                    tanto che per le strade non ci sono cestini (i giapponesi sono infatti abituati a gettare i rifiuti
+                    una
+                    volta giunti a casa). Inoltre scale, marciapiedi, nonchè le entrate dei mezzi pubblici, sono spesso
+                    organizzate dividendo in due corsie così che persone che vanno in versi opposti non si rechino
+                    fastidio.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- modal per md in su -->
+
+    <div class="modal fade modal-lg" id="modal-md" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">CONVENZIONI SOCIALI</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <b>Rispetto per l'armonia sociale</b>: concetto fondamentale nella società giapponese, per il quale
+                    si
+                    mira ad evitare conflitti aperti e a non disturbare gli altri, come ad esempio col volume della voce
+                    in
+                    luogo pubblico.<br>
+                    <b>Gerarchia e rispetto per l'autorità</b>: nella cultura giapponese è radicata la gerarchia
+                    sociale,
+                    con un
+                    rispetto particolarmente forte per gli anziani, i superiori sul posto di lavoro e, in generale, le
+                    figure di autorità.<br><b>Educazione e lavoro</b>: l'istruzione è altamente valorizzata ed è
+                    presente
+                    una grande pressione per ottenere buoni risultati accademici. Il mondo del lavoro è altrettanto
+                    competitivo, in quanto vengono fortemente valorizzate la produttività e collaboratività volte alla
+                    società.
+                    <br><b>Ordine e pulizia</b>: nella maggior parte dei luoghi pubblici è rivolta grande attenzione per
+                    la
+                    pulizia,
+                    tanto che per le strade non ci sono cestini (i giapponesi sono infatti abituati a gettare i rifiuti
+                    una
+                    volta giunti a casa). Inoltre scale, marciapiedi, nonchè le entrate dei mezzi pubblici, sono spesso
+                    organizzate dividendo in due corsie così che persone che vanno in versi opposti non si rechino
+                    fastidio.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- COSTI -->
+
+    <div id="costi_di_vita">
+        <div class="p-5 box_costi">
+            <h5 class="ms-4 text-light tw-bold">COSTI DI VITA</h5>
+            <div class="accordion bg-transparent" id="accordionExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                            ABITAZIONI
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Il mercato immobiliare varia notevolmente a seconda della posizione geografica e delle
+                            dimenioni della proprietà. Nei centri urbani, come Tokyo e Osaka, il prezzo delle case può
+                            essere estremamente alto, mentre in aree più remote o rurali i prezzi tendono ad essere più
+                            accessibili. Il rapporto prezzo/dimensione dipende anche dalla posizione all'interno della
+                            città. Le case più vicine al centro o in quartieri alla moda tendono ad avere prezzi più
+                            elevati per metri quadrati rispetto alle aree periferiche. Gli appartamenti sono più comuni
+                            rispetto alle case singole e l'affitto è un'opzione molto comune, soprattuto tra giovani.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            TRASPORTI
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Il sistema di trasporto giapponese è considerato uno dei più efficienti, affidabili e
+                            complessi al mondo. Alcuni di questi possono risultare costosi, specialmente i treni ad alta
+                            velocità e i taxi, mentre altri risultano essere relativamente convenienti. Il sistema di
+                            biglietti e tariffe si basa sulla distanza percorsa e sul tipo di mezzo usato. I biglietti
+                            possono essere acquistati alle stazioni, alle biglietterie o tramite carte prepagate come
+                            Suica o Pasmo.
+                            <ul>
+                                <li><b>treni</b>: quello giapponese è uno dei sistemi ferroviari più sviluppati e
+                                    comprende
+                                    treni ad alta velocità (<i>Shinkansen</i>), treni regionali e locali, nonché linee
+                                    suburbane e metropolitane. Molto famoso per la sua puntualità insolita.</li>
+                                <li><b>metropolitana</b>: reti estese di metropolitana coprono ogni angolo delle città
+                                    più
+                                    importanti e delle aree circostanti , tra cui Tokyo, Osaka e Nagoya.</li>
+                                <li><b>autobus</b>: gli autobus urbani e suburbani forniscono un'alternativa ai treni e
+                                    alla
+                                    metropolitana, soprattutto nelle zone meno servite dalle ferrovie.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            SPESE GENERALI
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Il costo del cibo può essere moderato se si acquistano alimenti nei supermercati e nei
+                            mercati locali, ma può diventare significativamente più alto mangiando fuori o acquistando
+                            cibi pronti. Tuttavia, ci sono anche opzioni convenienti come i <i>bento</i> (pasti pronti)
+                            e i
+                            ristoranti di noodle economici.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SOCIAL -->
+
+    <div class="row g-0 text-bg-dark social_cont">
+        <div class="col-sm-6">
+            <p class="bold fs-4">CONTATTACI</p>
+            <p>+39 0880 127 109<br>giappo.gira@gmail.com</p>
+        </div>
+        <div class="col-sm-6 social_icon d-flex justify-content-center justify-content-sm-end mt-4">
+            <a href="https://www.facebook.com/visitjapan" target="_blank"><img src="../images/facebook.png"
+                    alt="facebook"></a>
+            <a href="https://www.instagram.com/japan.explores" target="_blank"><img src="../images/instagram.png"
+                    alt="instagram"></a>
+            <a href="https://www.linkedin.com" target="_blank"><img src="../images/linkedin.png" alt="linkedin"></a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous">
+    </script>
+    <script src="../javascript/myScript.js"></script>
+</body>
+
+</html>

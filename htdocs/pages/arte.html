@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <title>GiappoGira</title>
+
+    <link rel="icon" type="image/x-icon" href="../images/favicon.jpg">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body class="montserrat  overflow-x-hidden">
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar bg_navbar2 fixed-top" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">GIAPPOGIRA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-top navbar_fit" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">GIAPPOGIRA</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="../index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./territorio.html">Territorio</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Cultura
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="./lingua.html">Lingua</a></li>
+                                <li><a class="dropdown-item" href="./arte.html">Arte</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./societa.html">Società</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./index.html">About Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- COVER -->
+
+    <div class="row g-0 copertura text-center d-flex flex-column-reverse flex-lg-row">
+        <div class="col-lg-6 bg_scatola2 text-light p-5">
+            <h1>ARTE</h1>
+            <div class="row w-75 mx-auto">
+                <div class="col-6 text-center dim_gatti">
+                    <a href="#classica" class="text-decoration-none text-light">
+                        <img src="../images/gatto_urlo.png" alt="arte classica">
+                        <p>ARTE CLASSICA</p>
+                    </a>
+                </div>
+                <div class="col-6 text-center dim_gatti">
+                    <a href="#moderna" class="text-decoration-none text-light">
+                        <img src="../images/gatto_insaccato.png" alt="arte moderna">
+                        <p>ARTE MODERNA</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 bg_art">
+        </div>
+    </div>
+
+    <!-- INTRODUZIONE -->
+
+    <div class="text-center w-50 dim_cap px-4 mx-auto my-5 fs-6">
+        <h5>L'ARTE GIAPPONESE</h5>
+        <p>L'arte giapponese è un tesoro di tradizioni millenarie e innovazioni moderne che riflettono la profonda
+            spiritualità, la ricca storia e la sensibilità estetica del popolo giapponese. Da antiche forme d'arte come
+            la pittura a inchiostro e la calligrafia, alla vibrante scena contemporanea dell'animazione e del manga,
+            l'arte giapponese ha continuato a evolversi, adattandosi alle trasformazioni sociali e culturali nel corso
+            dei secoli</p>
+    </div>
+
+    <!-- ARTE CLASSICA -->
+
+    <div id="classica" class="row mx-2 g-4">
+        <div class="col-lg-6">
+            <div class="card mb-3">
+                <div class="row g-0">
+                    <div class="col-md-4 img_classica">
+                        <img src="../images/ukiyo.jpg" class="w-100 rounded-start" alt="ukiyo">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h5 class="card-title">ARTE UKIYO-E</h5>
+                            <p class="card-text">L'arte Ukiyo-e nasce nel XVII secolo, durante il periodo Edo.
+                                Quest'arte tradizionale giapponese, combinazione di minimalismo, eleganza e precisone,
+                                rappresenta un genere di stampa artistica su carta realizzata tramite degli stampi in
+                                legno. Si diffuse principalmente grazie alle opere di Hishikawa Moronobu e inizialmente
+                                era caratterizzata da uno stile monocromatico, che venne poi sostituito dai colori
+                                intorno al 1765, prima inseriti a mano e poi, grazie a Suzuki Harunobu, tramite la
+                                stampa nishiki-e. Essendo prodotte in massa, le opere non erano costose.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="card mb-3">
+                <div class="row g-0">
+                    <div class="col-md-4 img_classica">
+                        <img src="../images/shodo.jpg" class="w-100 rounded-start" alt="shodo">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h5 class="card-title">SHODO</h5>
+                            <p class="card-text">Lo shodo, chiamato anche "arte della calligrafia", è una forma d'arte
+                                che si concentra sulla scrittura di caratteri cinesi e giapponesi con pennelli a
+                                inchiostro su carta o seta. Fonda le sue radici in Cina e si evolve poi in una forma
+                                distinta in Giappone. Nella cultura del paese non si limita semplicemente alla
+                                trascrizione di parole, bensì assume un valore spirituale enfatizzando la semplicità, la
+                                purezza e la spontaneità. L'obbiettivo è quello di esprimere attraverso la forma di ogni
+                                carattere concetti astratti come bellezza, armonia ed equilibrio.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ARTE MODERNA -->
+
+    <!-- manga -->
+
+    <div id="moderna" class="bg-secondary-subtle mb-5 p-5">
+        <h5 class="text-center">I MANGA</h5>
+        <p>Verso la metà del XX secolo, con l'avvento dell'animazione e dei fumetti, il Giappone ha sviluppato una forma
+            d'arte unica: i manga e gli anime.
+            Con manga si intendono tutti i fumetti giapponesi, caratterizzati da uno stile di disegno unico e
+            inconfondibile, che abbracciano una vasta gamma di generi. I quattro più diffusi sono:</p>
+        <div class="scroll_cont w-75 mx-auto">
+            <ul>
+                <li>
+                    <p class="fw-bold">SHONEN</p>
+                    <p>Indirizzato a un pubblico maschile adolescente, caratterizzato da scene d'azione animate (es.
+                        Dragon
+                        Ball, Naruto)</p>
+                </li>
+                <li>
+                    <p class="fw-bold">SHOJO</p>
+                    <p>Indirizzato a un pubblico femminile adolescente, caratteristico per le sue storie d'amore (es.
+                        Sailor
+                        Moon, Nana).</p>
+                </li>
+                <li>
+                    <p class="fw-bold">SEINEN</p>
+                    <p>Rivolto a un pubblico maschile adulto, con scene forti e sconvolgenti (es. Berserk, Ghost in the
+                        Shell).</p>
+                </li>
+                <li>
+                    <p class="fw-bold">JOSEI</p>
+                    <p>Rivolto a un pubblico femminile adulto, con storie simili allo shojo ma più sobrie e realistiche
+                        (es.
+                        Sakuragari, Tomie).</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- anime -->
+
+    <div class="px-5 ">
+        <h5 class="text-center">ANIME</h5>
+        <p>L'anime è l'equivalente animato del manga, e spesso si basa su quest'ultimo. Tuttavia, l'anime ha il
+            vantaggio di aggiungere animazioni, doppiaggio, musica, effetti sonori e spesso colori, portando a storie e
+            personaggi
+            del manga vita in modo dinamico e coinvolgente. Oltre alle trasposizioni dirette dei manga, l'anime
+            originale è anch'esso un genere popolare. Serie come "Neon Genesis Evangelion", "Cowboy Bebop" e il rinomato
+            "Studio Ghibli" hanno guadagnato elogi critici e hanno raccolto un seguito internazionale appassionato.</p>
+    </div>
+    <div class="row g-4 m-5 mx-5 mb-5">
+        <div class="col-md-4">
+            <img src="../images/anime1.png" alt="anime1" class="w-100 h-100 rounded">
+        </div>
+        <div class="col-md-4">
+            <img src="../images/anime3.jpg" alt="anime3" class="w-100 h-100 rounded">
+        </div>
+        <div class="col-md-4">
+            <img src="../images/anime2.jpg" alt="anime2" class="w-100 h-100 rounded">
+        </div>
+    </div>
+
+    <!-- SOCIAL -->
+
+    <div class="row g-0 text-bg-dark social_cont">
+        <div class="col-sm-6">
+            <p class="bold fs-4">CONTATTACI</p>
+            <p>+39 0880 127 109<br>giappo.gira@gmail.com</p>
+        </div>
+        <div class="col-sm-6 social_icon d-flex justify-content-center justify-content-sm-end mt-4">
+            <a href="https://www.facebook.com/visitjapan" target="_blank"><img src="../images/facebook.png"
+                    alt="facebook"></a>
+            <a href="https://www.instagram.com/japan.explores" target="_blank"><img src="../images/instagram.png"
+                    alt="instagram"></a>
+            <a href="https://www.linkedin.com" target="_blank"><img src="../images/linkedin.png" alt="linkedin"></a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous">
+    </script>
+    <script src="../javascript/myScript.js"></script>
+</body>
+
+</html>

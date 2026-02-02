@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* CSS COMUNE */
+
+.navbar_fit{
+    height: fit-content !important;
+}
+
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.social_cont {
+    padding: 2rem;
+}
+
+.social_icon a img {
+    margin: 1rem;
+    height: 3rem;
+    width: 3rem;
+    opacity: 0.5;
+    transition: .5s;
+}
+
+.social_icon a img:hover {
+    opacity: 1;
+    transition: 0.2s;
+}
+
+.copertura{
+    height: 100vh;
+}
+
+.dim_gatti a img{
+    height: 6rem;
+    width: 6rem;
+}
+
+.dim_gatti a p{
+    font-size: 12px;
+}
+
+.box_img img{
+    height: 80%;
+    width: 80%;
+}
+
+.box_info p{
+    font-size: 1w;
+}
+
+/*CSS INDEX */
+
+.background-video {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    z-index: -1;
+}
+
+.style_info {
+    background-image: linear-gradient(rgba(66, 66, 66, 0.3), rgba(66, 66, 66, .3)) !important;
+    color: white;
+    position: relative;
+    top: 0;
+    height: 100vh;
+    width: 100vw;
+    padding: 20px;
+}
+
+.title {
+    margin-top: 15rem;
+    text-align: center;
+    font-size: 1rem;
+    background-color: rgba(33, 33, 33, 0.5);
+    padding: 2rem 5rem 2rem 5rem;
+    border-radius: 20px;
+}
+
+.title h1 {
+    font-size: 4vw;
+}
+
+.title a button p{
+    font-size: 1rem;
+    margin: 0;
+}
+
+.accordion {
+    background-color: #434343;
+    color: #fffcfc;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    outline: none;
+    transition: 0.2s;
+}
+
+.accordion:active {
+    background-color: #232323;
+}
+
+.panel {
+    padding: 0 18px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.1s ease-out;
+}
+
+.op_container {
+    background-image: linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255));
+}
+
+.op_card {
+    width: 90%;
+    text-align: center;
+}
+
+.op_card div div div {
+    margin-top: 5rem;
+}
+
+.op_card div div img {
+    width: 100%;
+    height: 15rem;
+    opacity: 0.45;
+}
+
+/* CSS ABOUT US */
+
+.aboutUs_cont {
+    margin-top: 5rem;
+    width: 100%;
+}
+
+.aboutUs_cont img {
+    height: 100%;
+    width: 100%;
+}
+
+.idea_cont div img {
+    height: 100%;
+    width: 100%;
+}
+
+.idea_cont div p {
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+/* CSS TERRITORIO */
+
+.bg_territory{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4),rgba(0, 0, 0, 0.4)),url(../images/citta.jpg);
+    background-size: cover;
+}
+
+.bg_scatola1{
+    background-color: rgb(27, 34, 37);
+}
+
+.bg_navbar1{
+    background-color: rgb(27, 34, 37);
+}
+
+.bg_scatola1 h1{
+    margin-top: 9vw;
+    font-size: calc(1.545rem + 3.54vw);
+}
+
+/* CSS ARTE */
+
+.bg_art{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4),rgba(0, 0, 0, 0.4)),url(../images/art.jpg);
+    background-size: cover;
+}
+
+.bg_scatola2{
+    background-color: rgb(2, 19, 31);
+}
+
+.bg_navbar2{
+    background-color: rgb(2, 19, 31);
+}
+
+.bg_scatola2 h1{
+    margin-top: 9vw;
+    font-size: calc(1.545rem + 3.54vw);
+}
+
+.img_classica img{
+    height: 100%;
+}
+
+.scroll_cont{
+    height: 200px;
+    overflow-y: scroll;
+}
+
+/* CSS SOCIETA */
+
+.bg_societa{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4),rgba(0, 0, 0, 0.4)),url(../images/societa.jpg);
+    background-size: cover;
+}
+
+.bg_scatola3{
+    background-color: rgb(97, 97, 97);
+}
+
+.bg_navbar3{
+    background-color: rgb(97, 97, 97);
+}
+
+.bg_scatola3 h1{
+    margin-top: 9vw;
+    font-size: calc(1.545rem + 3.54vw);
+}
+
+.box_costi{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4),rgba(0, 0, 0, 0.4)),url(../images/abitazione.jpg);
+    background-size: cover;
+}
+
+/* convenzioni */
+
+.bgDiv{
+    background-image: url("../images/popolo.jpg");
+    background-size: cover;
+}
+
+.bgDiv div{
+    background-image: linear-gradient(to right top, black, transparent 55%);
+}
+
+.bgDiv div p{
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.contInfo div p:first-child{
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.contInfo div p:nth-child(2){
+    font-size: 15px;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+/* CSS LINGUA */
+
+.bg_lingua{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4),rgba(0, 0, 0, 0.4)),url(../images/lingua.jpg);
+    background-size: cover;
+}
+
+.bg_scatola4{
+    background-color: rgb(14, 21, 26);
+}
+
+.bg_navbar4{
+    background-color: rgb(14, 21, 26);
+}
+
+.bg_scatola4 h1{
+    margin-top: 9vw;
+    font-size: calc(1.545rem + 3.54vw);
+}
+
+.chart_sizing div div{
+    height: auto;
+}
+
+.chart_sizing div div img{
+    height: 40%;
+    width: 100%;
+}
+
+.chart_sizing div div div p{
+    font-size: 1vw;
+}
+
+.cur_height img{
+    height: 20vw;
+}
+
+/* media query per schermo < lg */
+
+@media only screen and (max-width: 992px){
+    .bg_lingua, .bg_territory,.bg_art, .bg_societa,.bg_scatola4, .bg_scatola1, .bg_scatola2, .bg_scatola3{
+        height: 50vh;
+    }
+
+    /* arte */
+    .img_classica{
+        height: 400px;
+    }
+}
+
+/* media query per schermo < md */
+
+@media only screen and (max-width: 768px){
+    .dim_cap{
+        width: 100% !important;
+    }
+}
